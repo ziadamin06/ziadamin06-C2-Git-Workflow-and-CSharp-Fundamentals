@@ -19,7 +19,7 @@ if (basicSalary < 0)
 }
 else if (grossSales < 0)
 {
-    isValid = false;
+
     errorMessage = "Error: Gross sales cannot be negative.";
 }
 else if (returnedProducts < 0)
@@ -81,11 +81,12 @@ if (isValid)
     finalCommission = commission - commissionDeduction;
 
     // ========== REPORT ==========
-    
-    Console.WriteLine($"Employee: {employeeName}");
-    Console.WriteLine($"Net Sales: {netSales}");
-    Console.WriteLine($"Achievement Percentage: {achievementPercentage}%");
-    Console.WriteLine($"Commission Earned: {commission}");
+
+    Console.WriteLine("==================================================");
+    Console.WriteLine("                   SALES REPORT");
+    Console.WriteLine("==================================================");
+    Console.WriteLine($"Employee Name                 : {employeeName}");
+    Console.WriteLine($"Basic Salary                  : {basicSalary:N2} EGP");
 }
 else
 {
