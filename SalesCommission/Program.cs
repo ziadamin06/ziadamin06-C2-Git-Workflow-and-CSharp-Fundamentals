@@ -104,7 +104,7 @@ if (isValid)
     // ========== REPORT ==========
 
     Console.WriteLine("==================================================");
-    Console.WriteLine("                   SALES REPORT");
+    Console.WriteLine("                   SALES COMMISSION REPORT");
     Console.WriteLine("==================================================");
     Console.WriteLine($"Employee Name                 : {employeeName}");
     Console.WriteLine($"Basic Salary                  : {basicSalary:N2} EGP");
