@@ -92,7 +92,7 @@ if (isValid)
 
     if (achievementPercentage >= 150 && returnrate <= 5)
     {
-        bonus = 2000m;
+        bonus = 3000m;
     }
     else
     {
