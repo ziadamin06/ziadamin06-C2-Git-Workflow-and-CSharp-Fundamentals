@@ -45,9 +45,18 @@ if (isValid)
     decimal achievementPercentage = (netSales / monthlyTarget) * 100;
     decimal commissionrate = 0.05m;
     decimal commission = 0m;
-    decimal returnrate = (returnedProducts / grossSales) * 100;
+    decimal returnrate = 0m;
     decimal commissionDeduction = 0m;
     decimal finalCommission = 0m;
+
+    if (grossSales == 0)
+    {
+        returnrate = 0m;
+    }
+    else
+    {
+        returnrate = (returnedProducts / grossSales) * 100;
+    }
 
     if (achievementPercentage >= 50 && achievementPercentage < 100)
     {
