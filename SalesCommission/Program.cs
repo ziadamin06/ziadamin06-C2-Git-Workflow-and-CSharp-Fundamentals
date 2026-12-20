@@ -48,6 +48,8 @@ if (isValid)
     decimal returnrate = 0m;
     decimal commissionDeduction = 0m;
     decimal finalCommission = 0m;
+    decimal bonus = 0m;
+    decimal finalcompensation = 0m;
 
     if (grossSales == 0)
     {
@@ -88,6 +90,17 @@ if (isValid)
 
     finalCommission = commission - commissionDeduction;
 
+    if (achievementPercentage >= 150 && returnrate <= 5)
+    {
+        bonus = 2000m;
+    }
+    else
+    {
+        bonus = 0m;
+    }
+
+    finalcompensation = basicSalary + finalCommission + bonus;
+
     // ========== REPORT ==========
 
     Console.WriteLine("==================================================");
@@ -107,6 +120,9 @@ if (isValid)
     Console.WriteLine($"Original Commission             : {commission:N2} EGP");
     Console.WriteLine($"Commission Deduction            : {commissionDeduction:N2} EGP");
     Console.WriteLine($"Final Commission                : {finalCommission:N2} EGP");
+    Console.WriteLine($"Bonus                           : {bonus:N2} EGP");
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Final Compensation              : {finalcompensation:N2} EGP");
 }
 else
 {
